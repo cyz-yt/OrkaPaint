@@ -6,23 +6,27 @@ A drawing program for Windows - a bit more than plain Paint: layers, selections,
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaPaint/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkapaint.php)
 
-Current version: **1.0.2 "Azurite"**
+Current version: **1.1 "Bistre"**
 
 ## What it does
 
 **Drawing**
 - Pencil, brush, eraser, bucket fill, colour picker, line, rectangle, ellipse and text you type straight onto the picture.
+- Nine kinds of brushes, like in Paint from Windows: round, calligraphy brush and pen, airbrush, oil, crayon, marker, pencil and watercolour.
+- 18 ready shapes (arrows, stars, speech bubbles, heart...) with outline and fill, which you can still move and stretch before they go onto the picture.
+- Linear and radial gradients, and mirror drawing with 2, 4, 6 or 8 parts.
+- Pen pressure on tablets and touch screens with a pen.
 - Select an area, move it, cut, copy, crop to it, or fill and clear it. Like in Paint, moving a piece of the background leaves the second colour behind; on other layers it leaves transparency.
 - Size and opacity for every tool, and a colour wheel with your own swatches.
 
 **Layers**
-- Add, duplicate, hide, reorder, merge down and flatten. Each layer has its own opacity.
+- Add, duplicate, hide, reorder, merge down and flatten. Each layer has its own opacity and blend mode (multiply, screen, overlay...).
 - Paste as a new layer. Save as `.ora` (OpenRaster) to keep the layers - GIMP and Krita open it too.
 
 **Picture**
 - Resize, canvas size, crop, rotate and flip.
 - Adjustments: brightness and contrast, hue and saturation, black and white, invert colours.
-- Effects with a live preview: blur, sharpen, pixelate.
+- Over 40 effects with a live preview, in groups like in Paint.NET: artistic, photo, blur, distort, noise, render and more. Plus sepia and posterize.
 
 **Around it**
 - Several pictures at once, in tabs.
@@ -30,9 +34,9 @@ Current version: **1.0.2 "Azurite"**
 - Floating panels (Tools, Colours, History, Layers) you can move, hide and bring back with F5-F8.
 - Light or dark (the same as Windows at first), plus a classic look with square corners like Windows 10.
 - Windows in 8 languages: English, Polish, German, Spanish, French, Italian, Portuguese and Ukrainian - Windows language by default. Yours is missing? Settings > Language editor.
-- "Open in OrkaPaint" in the Explorer menu for pictures (an option in Settings).
-- A short tutorial on the first run and a tip on every run after.
-- Portable mode: put an empty `portable.txt` next to `OrkaPaint.exe` and the settings and log stay next to it.
+- "Edit in OrkaPaint" in the Explorer menu for pictures (an option in Settings).
+- A short tutorial on the first run, and Documentation (F1) with every tool explained.
+- Portable version: a zip without a setup, with the settings kept next to the program (see below).
 
 Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 
@@ -40,14 +44,16 @@ Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 
 | | |
 |---|---|
-| ![Dark theme](screenshots/dark.png) | ![Text](screenshots/text.png) |
-| The dark theme | Typing text straight onto the picture |
-| ![Settings](screenshots/settings.png) | ![Classic look](screenshots/classic.png) |
-| Settings with tabs at the top | The classic look (1.0.1) |
+| ![Dark theme](screenshots/dark.png) | ![Brushes](screenshots/brushes.png) |
+| The dark theme | Nine kinds of brushes |
+| ![Effects](screenshots/effects-menu.png) | ![Settings](screenshots/settings.png) |
+| Over 40 effects in groups | Settings |
+| ![Classic look](screenshots/classic.png) | ![Text](screenshots/text.png) |
+| The classic look, square like Windows 10 | Typing text straight onto the picture |
 
 ## Installing
 
-1. Download `OrkaPaint-1.0.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
+1. Download `OrkaPaint-1.1-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. **Express** installs everything. **Custom** lets you leave out window languages.
 
@@ -56,12 +62,24 @@ Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 **Quiet install** (for scripts):
 
 ```
-OrkaPaint-1.0.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /contextmenu=no /updates=yes /theme=system
+OrkaPaint-1.1-setup.exe /SILENT /CURRENTUSER /openwith=yes /contextmenu=no /updates=yes /theme=system
 ```
 
-`/openwith=no` leaves file associations alone, `/contextmenu=yes` adds "Open in OrkaPaint" to the Explorer menu, `/updates=no` turns off the update check, `/theme=light` or `/theme=dark` picks the theme, and `/ALLUSERS` installs for everyone.
+`/openwith=no` leaves file associations alone, `/contextmenu=yes` adds "Edit in OrkaPaint" to the Explorer menu, `/updates=no` turns off the update check, `/theme=light` or `/theme=dark` picks the theme, and `/ALLUSERS` installs for everyone.
 
 Without these switches, an update keeps what is set now.
+
+### Portable version (no setup)
+
+1. Download `OrkaPaint-1.1-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
+2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
+3. Run `OrkaPaint.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
+
+Settings and the log are kept in the `Data` folder next to `OrkaPaint.exe`, so the whole program goes wherever the folder goes. Nothing goes to AppData.
+
+- **Updating:** when OrkaPaint finds a new version, **Download the Zip** opens the Releases page. Unpack the new zip over the old folder and replace the files - `Data` stays, and so do your settings.
+- **Moving from the installed version:** copy everything from `%APPDATA%\OrkaPaint` into `Data`.
+- **Settings in AppData after all:** delete `portable.txt`, and OrkaPaint works like the installed version.
 
 ## Keyboard
 
@@ -88,6 +106,17 @@ Without these switches, an update keeps what is set now.
 - **Problem reports:** sent only when you click **Send Report**. You see every line first, and there are no pictures, file names, folders or your Windows user name in it. *Settings*
 
 Something wrong? Help > Show Log opens the log, and the [diagnostics page](https://cyzs-retroweb.rf.gd/orkapaint-diagnostyka.php) reads it in your browser.
+
+## Changes in 1.1 "Bistre"
+
+- Nine kinds of brushes, 18 shapes, gradients and mirror drawing.
+- Over 40 effects in groups - artistic, photo, blur, distort, noise, render and more.
+- Blend modes for layers, kept in `.ora` files. Pen pressure.
+- A quick icon bar, a new look with smooth animations (you can turn them off), and Settings in six tidy pages.
+- Smooth zoom with two fingers on a touchpad.
+- Documentation (F1) and a log window in the ? menu, and Close All Pictures.
+- "Open in OrkaPaint" in Explorer is now "Edit in OrkaPaint".
+- Updates started from OrkaPaint install quietly in the background, and OrkaPaint starts again by itself.
 
 ## Changes in 1.0.2 "Azurite"
 
