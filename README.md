@@ -135,6 +135,10 @@ Bug fixes. I am very sorry for putting out such faulty updates - 1.0.1 should no
 - A language editor in Settings. The Polish is written from scratch.
 - The Explorer menu and file type names in the program's language, and a new "Up to Date" window.
 
+## Privacy
+
+OrkaPaint has no account, no ads and no tracking. What it sends online, why, and how to switch each thing off is in [PRIVACY.md](PRIVACY.md).
+
 ## Built with
 
 - VB.NET and Windows Forms on .NET Framework 4.7.2
