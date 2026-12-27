@@ -6,7 +6,7 @@ A drawing program for Windows - a bit more than plain Paint: layers, selections,
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaPaint/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkapaint.php)
 
-Current version: **1.1.1 "Bistre"**
+Current version: **1.1.2 "Bistre"**
 
 ## What it does
 
@@ -53,7 +53,7 @@ Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 
 ## Installing
 
-1. Download `OrkaPaint-1.1.1-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
+1. Download `OrkaPaint-1.1.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. **Express** installs everything. **Custom** lets you leave out window languages.
 
@@ -62,7 +62,7 @@ Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 **Quiet install** (for scripts):
 
 ```
-OrkaPaint-1.1.1-setup.exe /SILENT /CURRENTUSER /openwith=yes /contextmenu=no /updates=yes /theme=system
+OrkaPaint-1.1.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /contextmenu=no /updates=yes /theme=system
 ```
 
 `/openwith=no` leaves file associations alone, `/contextmenu=yes` adds "Edit in OrkaPaint" to the Explorer menu, `/updates=no` turns off the update check, `/theme=light` or `/theme=dark` picks the theme, and `/ALLUSERS` installs for everyone.
@@ -71,7 +71,7 @@ Without these switches, an update keeps what is set now.
 
 ### Portable version (no setup)
 
-1. Download `OrkaPaint-1.1.1-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
+1. Download `OrkaPaint-1.1.2-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
 2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
 3. Run `OrkaPaint.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
 
