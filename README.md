@@ -6,7 +6,7 @@ A drawing program for Windows - a bit more than plain Paint: layers, selections,
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaPaint/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkapaint.php)
 
-Current version: **1.1.2 "Bistre"**
+Current version: **1.2 "Carmine"**
 
 ## What it does
 
@@ -17,6 +17,7 @@ Current version: **1.1.2 "Bistre"**
 - Linear and radial gradients, and mirror drawing with 2, 4, 6 or 8 parts.
 - Pen pressure on tablets and touch screens with a pen.
 - Select an area, move it, cut, copy, crop to it, or fill and clear it. Like in Paint, moving a piece of the background leaves the second colour behind; on other layers it leaves transparency.
+- Lasso and magic wand: select any shape, or a whole colour with a tolerance. Ctrl adds, the right button takes away, and copying, moving, painting and effects keep to the exact shape.
 - Size and opacity for every tool, and a colour wheel with your own swatches.
 
 **Layers**
@@ -30,12 +31,13 @@ Current version: **1.1.2 "Bistre"**
 
 **Around it**
 - Several pictures at once, in tabs.
+- Printing (Ctrl+P): the picture on one page.
 - History: click any step to go back to it.
 - Floating panels (Tools, Colours, History, Layers) you can move, hide and bring back with F5-F8.
 - Light or dark (the same as Windows at first), plus a classic look with square corners like Windows 10.
 - Windows in 8 languages: English, Polish, German, Spanish, French, Italian, Portuguese and Ukrainian - Windows language by default. Yours is missing? Settings > Language editor.
 - "Edit in OrkaPaint" in the Explorer menu for pictures (an option in Settings).
-- A short tutorial on the first run, and Documentation (F1) with every tool explained.
+- Documentation (F1) with every tool explained.
 - Portable version: a zip without a setup, with the settings kept next to the program (see below).
 
 Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
@@ -44,6 +46,8 @@ Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 
 | | |
 |---|---|
+| ![Lasso](screenshots/lasso.png) | ![Magic wand](screenshots/wand.png) |
+| The lasso - new in 1.2 | The magic wand - new in 1.2 |
 | ![Dark theme](screenshots/dark.png) | ![Brushes](screenshots/brushes.png) |
 | The dark theme | Nine kinds of brushes |
 | ![Effects](screenshots/effects-menu.png) | ![Settings](screenshots/settings.png) |
@@ -53,7 +57,7 @@ Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 
 ## Installing
 
-1. Download `OrkaPaint-1.1.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
+1. Download `OrkaPaint-1.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. **Express** installs everything. **Custom** lets you leave out window languages.
 
@@ -62,7 +66,7 @@ Opens PNG, JPG, BMP, GIF, TIFF, ICO and `.ora`. Saves PNG, JPG, BMP and `.ora`.
 **Quiet install** (for scripts):
 
 ```
-OrkaPaint-1.1.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /contextmenu=no /updates=yes /theme=system
+OrkaPaint-1.2-setup.exe /SILENT /CURRENTUSER /openwith=yes /contextmenu=no /updates=yes /theme=system
 ```
 
 `/openwith=no` leaves file associations alone, `/contextmenu=yes` adds "Edit in OrkaPaint" to the Explorer menu, `/updates=no` turns off the update check, `/theme=light` or `/theme=dark` picks the theme, and `/ALLUSERS` installs for everyone.
@@ -71,7 +75,7 @@ Without these switches, an update keeps what is set now.
 
 ### Portable version (no setup)
 
-1. Download `OrkaPaint-1.1.2-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
+1. Download `OrkaPaint-1.2-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPaint/releases/latest).
 2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
 3. Run `OrkaPaint.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
 
@@ -85,27 +89,38 @@ Settings and the log are kept in the `Data` folder next to `OrkaPaint.exe`, so t
 
 | Key | What it does |
 |---|---|
-| M, V | Select, move |
+| M, S, W | Select a rectangle, lasso, magic wand |
+| V | Move |
 | P, B, E | Pencil, brush, eraser |
 | G, I | Bucket fill, colour picker |
 | T | Text |
 | L, R, O | Line, rectangle, ellipse |
 | Ctrl+N, Ctrl+O, Ctrl+S, Ctrl+W | New, open, save, close picture |
+| Ctrl+Alt+S | Save all pictures |
+| Ctrl+P | Print |
 | Ctrl+Z, Ctrl+Y | Undo, redo |
 | Ctrl+X, Ctrl+C, Ctrl+V | Cut, copy, paste as a new layer |
-| Ctrl+A, Ctrl+D | Select all, deselect |
+| Ctrl+A, Ctrl+D, Ctrl+Shift+I | Select all, deselect, invert the selection |
 | Ctrl+R | Resize |
 | Ctrl+J, Ctrl+E | Duplicate layer, merge down |
 | Ctrl+I | Invert colours |
 | F5, F6, F7, F8 | Tools, History, Layers and Colours panels |
-| F1 | All keyboard shortcuts |
+| F1 | Documentation, with all keyboard shortcuts |
 
 ## What goes online
 
 - **Update check:** each time OrkaPaint starts, it reads a small version file from the website in the background. A new version is downloaded only from this GitHub page, only after you say yes, and only runs when its SHA-256 matches. *Settings*
 - **Problem reports:** sent only when you click **Send Report**. You see every line first, and there are no pictures, file names, folders or your Windows user name in it. *Settings*
 
-Something wrong? Help > Show Log opens the log, and the [diagnostics page](https://cyzs-retroweb.rf.gd/orkapaint-diagnostyka.php) reads it in your browser.
+Something wrong? Show Log in the ? menu opens the log, and the [diagnostics page](https://cyzs-retroweb.rf.gd/orkapaint-diagnostyka.php) reads it in your browser.
+
+## Changes in 1.2 "Carmine"
+
+- Lasso (S) and magic wand (W), and Invert Selection (Ctrl+Shift+I). Everything you do keeps to the exact shape.
+- Printing (Ctrl+P): the picture on one page.
+- Settings, About, updates, messages and reports are now the same windows as in OrkaNote. New in the menus: Save All, Status Bar and Theme.
+- Fixed: with two monitors the ? menu opened on the other one.
+- The tutorial from the first start is gone - Documentation is under F1.
 
 ## Changes in 1.1 "Bistre"
 
@@ -150,4 +165,4 @@ OrkaPaint has no account, no ads and no tracking. What it sends online, why, and
 - [OrkaNote](https://github.com/cyz-yt/OrkaNote): a Notepad for Windows with tabs that come back, colours for code, Run (F9) for scripts and a dark theme.
 - [OrkaLinux](https://github.com/cyz-yt/OrkaLinux): a Linux distribution built on Debian 13 with KDE Plasma 6.
 - [cyz's ISO Creator](https://github.com/cyz-yt/cyzs-ISO-Creator): makes an ISO file from a folder - for getting documents into a virtual machine without VMware Tools.
-- [cyz's LAN Drop](https://github.com/cyz-yt/cyzs-LAN-Drop): sends files and folders to another computer on the same network - you type a 4-digit code and that's it. Encrypted, and nothing goes through the internet.
+- [cyz's LAN Drop](https://github.com/cyz-yt/cyzs-LAN-Drop): sends files, folders and text to another computer on the same network with a 4-digit code, or to a phone with a QR code. Nothing goes through the internet.

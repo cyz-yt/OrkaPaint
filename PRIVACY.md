@@ -1,6 +1,6 @@
 # OrkaPaint privacy policy
 
-Last updated: 24 December 2026
+Last updated: 1 January 2027
 
 OrkaPaint is a drawing program made by one person, cyz-yt. It has no account, no ads and no tracking. Your pictures are yours and stay on your computer. Only two things ever go online, and both are described below.
 
@@ -20,7 +20,7 @@ None of this is sent anywhere by itself. To delete it, uninstall OrkaPaint and a
 
 ## Problem reports
 
-When OrkaPaint crashes or freezes, it can offer to send me a report. **Nothing is sent unless you click Send**, and you can read the whole report before you do. You can also send one yourself from Help > **Report a Problem**.
+When OrkaPaint crashes or freezes, it can offer to send me a report. **Nothing is sent unless you click Send**, and you can read the whole report before you do. You can also send one yourself from the ? menu > **Report a Problem**.
 
 A report contains:
 
@@ -33,7 +33,7 @@ A report contains:
 
 Reports go to a private channel on my Discord server through a Discord webhook, so Discord stores them. Only I can read them, and I use them only to find and fix bugs. They stay in that channel's history. If there is no internet, the report is saved in the OrkaPaint data folder and put on your clipboard instead, and nothing is sent.
 
-Don't want to be asked? Settings > General > **Offer to send a report when something breaks**.
+Don't want to be asked? Settings > General > **Offer to send a report when something goes wrong**.
 
 ## Other services
 
